@@ -130,6 +130,8 @@ I/System.out(13648): nativeCreateWithData
 I/System.out(13648): nativeDelete
 ```
 
+For IoS (using xcode) there was no need for this since method completion was working perfectly as well as links to methods.
+For Android (android studio) method completion wasn't working for some unknown reason.
 ## Build Transactions
 
 - For android these set of tests provide a good pointer for building transactions 

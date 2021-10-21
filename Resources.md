@@ -66,10 +66,10 @@ Here we describe the api of the trustdart wallet library. Basically any crypto h
 Hence from these the following methods would be exposed
 
 - `createWallet`
-- `importWallet`
-- `generateAddress`
-- `validateAddress`
-- `buildTransaction`
+- `importWalletFromMnemonic`
+- `generateAddressForCoin`
+- `validateAddressForCoin`
+- `buildAndSignTransaction`
 
 
 ## CoinType Functions Hints
